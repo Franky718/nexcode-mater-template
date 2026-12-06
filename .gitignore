@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 .env.local
 worker_server.py
 cierre_ciclo_v4_powershell.txt
 estado_v4_sincronizado.txt
+=======
+﻿node_modules
+>>>>>>> d5ba1f9f2cb6dbdc8209c4a3a9eafeaa658989bf
