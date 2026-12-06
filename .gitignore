@@ -1,0 +1,4 @@
+.env.local
+worker_server.py
+cierre_ciclo_v4_powershell.txt
+estado_v4_sincronizado.txt
