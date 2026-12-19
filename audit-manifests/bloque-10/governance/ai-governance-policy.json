@@ -1,0 +1,34 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-10",
+    "prev_b9_seal_sha":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "ai_isolation_policy":  "STRICT_NAMESPACE_AND_MANIFEST_GATE",
+    "agents":  {
+                   "guardian":  {
+                                    "role":  "blue-team",
+                                    "container":  "guardian-lab",
+                                    "network":  "guardian_net_isolated",
+                                    "can_mutate_others":  false
+                                },
+                   "lilith":  {
+                                  "role":  "red-team",
+                                  "container":  "lilith-lab",
+                                  "network":  "lilith_lab_sandbox_only",
+                                  "can_mutate_others":  false
+                              },
+                   "vespera":  {
+                                   "role":  "purple-team",
+                                   "container":  "vespera-purple-lab",
+                                   "network":  "purple_net_isolated",
+                                   "can_mutate_others":  false
+                               }
+               },
+    "guardrails":  [
+                       "no_secrets_in_git",
+                       "max_retries_1",
+                       "explicit_timeout",
+                       "sha256_chain_required",
+                       "external_ai_sandboxed"
+                   ],
+    "secrets_included":  false
+}

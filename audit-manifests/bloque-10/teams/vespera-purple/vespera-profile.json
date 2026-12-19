@@ -1,0 +1,20 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "team_name":  "Vespera",
+    "role":  "purple-team",
+    "container_name":  "vespera-purple-lab",
+    "network_name":  "purple_net_isolated",
+    "capabilities":  [
+                         "attack_defense_correlation",
+                         "suricata_rule_drafting",
+                         "vlan_regression_check",
+                         "coverage_scoring"
+                     ],
+    "mounts_ro":  [
+                      "guardian-blue-summaries:ro",
+                      "lilith-red-sanitized:ro"
+                  ],
+    "write_scope":  "audit-manifests/bloque-10/teams/vespera-purple",
+    "prev_b9_seal_sha":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "secrets_included":  false
+}

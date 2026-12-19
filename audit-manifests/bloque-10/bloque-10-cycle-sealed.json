@@ -1,0 +1,10 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-10",
+    "status":  "CLOSED_GOVERNED_PURPLE_VERIFIED",
+    "purple_team_name":  "Vespera",
+    "podman_status":  "CLI_NOT_IN_WIN_PATH",
+    "governance_sha256":  "15aafe8ed354d2330df92cfcf4c194c304f5f749d8f4574a1be5582489cf29da",
+    "vespera_sha256":  "e096a28ec1370259e68b09cda8ed419893098a3563d1623864737a1550ecf647",
+    "secrets_included":  false
+}
