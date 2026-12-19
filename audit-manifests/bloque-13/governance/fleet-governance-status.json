@@ -1,0 +1,13 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-13",
+    "status":  "CLOSED_COMPLETE_GOVERNANCE_LOCKED",
+    "target_device":  "Redmi 10 (192.168.100.86:42839)",
+    "governance_nodes":  [
+                             "lilit",
+                             "guardian",
+                             "vespera"
+                         ],
+    "cleaners_locked":  true,
+    "secrets_included":  false
+}
