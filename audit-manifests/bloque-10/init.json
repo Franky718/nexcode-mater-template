@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-10",
+    "status":  "OPENED",
+    "prev_block":  "bloque-09",
+    "prev_seal_sha256":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "target_host":  "generativelanguage.googleapis.com",
+    "secrets_included":  false
+}

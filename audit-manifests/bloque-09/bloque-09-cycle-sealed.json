@@ -1,0 +1,12 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-09",
+    "status":  "CLOSED_COMPLETE_NO_LOOP",
+    "vlan_close_sha":  "a9d55f8cb9251a88b3fded55b6fbd45d8a4ae6bf901c9",
+    "listeners_8765":  1,
+    "loop_risk":  false,
+    "termux_probe_8765":  "000000_TIMEOUT_NO_RETRY",
+    "termux_tar_status":  "VERIFIED_LOCAL_OK",
+    "git_main_commit":  "efa6ae1ed99fc513e29af43618cd812cf046b072",
+    "secrets_included":  false
+}
