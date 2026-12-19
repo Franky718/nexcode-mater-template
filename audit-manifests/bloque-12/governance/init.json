@@ -1,0 +1,11 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-12",
+    "status":  "OPENED",
+    "prev_block":  "bloque-11",
+    "prev_seal_sha256":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "target_device":  "Redmi 10 (192.168.100.86:42839)",
+    "adb_cleanup":  "ADB_NOT_IN_PATH",
+    "scp_note":  "skipped_publickey_pending_authorized_keys",
+    "secrets_included":  false
+}
