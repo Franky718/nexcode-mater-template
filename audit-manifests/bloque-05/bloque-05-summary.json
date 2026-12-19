@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-05",
+    "status":  "VALIDATED_8765",
+    "laptop_wifi_ip":  "192.168.100.62",
+    "prev_seal_sha":  "b65dfe73694e46e7b6eb4afad0143d83c0a37e846e3c6293c0c1fede63017e39",
+    "alerts_recorded":  2,
+    "secrets_included":  false
+}
