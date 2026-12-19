@@ -1,0 +1,2 @@
+alert tcp 10.40.40.0/24 any -> 10.40.10.0/24 any (msg:"NEXCODE VLAN40 invitados hacia VLAN10 admin"; sid:9000007; rev:1;)
+alert tls any any -> $HOME_NET any (msg:"NEXCODE TLS anomalo en segmento monitoreado"; sid:9000008; rev:1;)

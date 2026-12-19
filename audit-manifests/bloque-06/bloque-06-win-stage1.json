@@ -1,0 +1,12 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-06",
+    "status":  "VALIDATED_STAGE_1",
+    "prev_summary_sha":  "3baa0307fe3e03b6ff25adbe180a7409464c9f0aef4df281b09a7aa673bc1a12",
+    "rules_file":  "nexcode-local.rules",
+    "min_sid":  9000001,
+    "tailscale_cli":  false,
+    "phone_8022_ok":  true,
+    "receiver_8765_ok":  true,
+    "secrets_included":  false
+}
