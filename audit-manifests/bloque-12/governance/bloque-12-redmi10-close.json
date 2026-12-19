@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-12",
+    "status":  "CLOSED_ADB_CLEANUP_LOGGED",
+    "target_device":  "Redmi 10 (192.168.100.86:42839)",
+    "win_adb_status":  "SKIPPED_WINGET_ADMIN_BLOCK",
+    "termux_adb_owner":  "u0_a740",
+    "secrets_included":  false
+}
