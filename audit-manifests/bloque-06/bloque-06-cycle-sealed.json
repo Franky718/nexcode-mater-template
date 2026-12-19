@@ -1,0 +1,10 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-06",
+    "status":  "CLOSED_COMPLETE_CROSS_VERIFIED",
+    "win_stage1_sha256":  "86eefcf38ca756b2c6e35644a8ea7b7c155e530265993b2476d6bc8bc61d3241",
+    "termux_tar_sha256":  null,
+    "tailscale0_termux":  "absent",
+    "git_main_commit":  "1144c770735c2b02fe32b0b160b0e750578fe89c",
+    "secrets_included":  false
+}
