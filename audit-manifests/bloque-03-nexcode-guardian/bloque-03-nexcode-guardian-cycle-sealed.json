@@ -1,0 +1,10 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-03-nexcode-guardian",
+    "status":  "CLOSED_COMPLETE_CROSS_VERIFIED",
+    "timestamp_utc":  "2026-12-19T02:05:28Z",
+    "host_target":  "generativelanguage.googleapis.com",
+    "phone_ip_sync":  "192.168.100.102",
+    "win_final_zip_sha256":  "182d29849f5cd9e2ec2e4f2c9bb5a62edc9935d8f302c78ed63e4a237c55ec93",
+    "termux_final_tar_sha256":  "a35008f0ff2b4e8821ac990b4810ecaab3d7b4a58be598dd06621d79bec6e27a"
+}

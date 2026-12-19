@@ -1,0 +1,41 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-03-nexcode-guardian",
+    "status":  "CLOSED_COMPLETE_HARDENED",
+    "timestamp_utc":  "2026-12-19T01:57:21Z",
+    "host_target":  "generativelanguage.googleapis.com",
+    "stack_telemetry":  {
+                            "google_sdk_target":  "generativelanguage.googleapis.com",
+                            "router_profiles":  [
+                                                    "gemini",
+                                                    "deepseek",
+                                                    "local-fallback"
+                                                ],
+                            "titanium_ref":  "unconfirmed-pending-user-definition",
+                            "offline_queue":  "sync_queue.db",
+                            "secrets_included":  false
+                        },
+    "guardian":  {
+                     "smb_445_blocked":  true,
+                     "local_port_2222_ok":  true,
+                     "gateway_192_168_100_1_ok":  true,
+                     "wsl2_target_hint":  "172.24.187.202",
+                     "podman_containers":  [
+
+                                           ]
+                 },
+    "lilith":  {
+                   "signature_suite":  "ED25519_OPENSSL+ML_DSA_65_REF",
+                   "pubkey_sha256":  "e4d65d6229fe52a6a7d2bcb507cf8fa73d363594815941548e40ff48257bd0cf",
+                   "win_fim_sha256":  {
+                                          "cierre-final.bin":  "81de4703ad9dabea4a06d20735c104c7bfaa5f6e1a0c99924e955330dc424aba",
+                                          "cierre-final.bin.sig":  "8ce4c8feaf6ad39454f02bf49c8d31610441d33f907e5f9e80641d7329d75905",
+                                          "lilith-ed25519.pub":  "e4d65d6229fe52a6a7d2bcb507cf8fa73d363594815941548e40ff48257bd0cf",
+                                          "bloque-03-nexcode-guardian-win-hardened.zip":  "4b3272bb33ce088a1982043726814017ff687105f7f44190b9566885cb901bd4",
+                                          "INDICE-HASHES-WIN.txt":  "766cd0fcad53ed804bd402840fc3025be95434f6178ac4a5fe53598fe554e1df"
+                                      },
+                   "wsl2_fim_raw":  [
+                                        "WSL_CHECK_ERROR"
+                                    ]
+               }
+}
