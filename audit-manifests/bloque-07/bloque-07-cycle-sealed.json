@@ -1,0 +1,10 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-07",
+    "status":  "CLOSED_WITH_8765_NOTE",
+    "win_audit_sha256":  "02d15de059e1be4c94e61d712d7b811f45ba418941c4df35fa29e8be4c6d6e47",
+    "receiver_8765_ok":  false,
+    "termux_tar_status":  "PENDING_FORWARDER_BG_AND_TAR",
+    "git_main_commit":  "6a85557b2cc45fc8cd2f30475ff04830546e46a1",
+    "secrets_included":  false
+}
