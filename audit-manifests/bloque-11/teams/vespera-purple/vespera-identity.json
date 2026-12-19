@@ -1,0 +1,17 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-11",
+    "environment_name":  "Vespera",
+    "team_role":  "purple-team",
+    "container_name":  "vespera-purple-lab",
+    "character_profile":  "neutral-robotic-automaton",
+    "image_tag_ref":  "image_generation_content/14021450495093565417",
+    "governance":  {
+                       "secrets_included":  false,
+                       "isolated_from_blue_and_red":  true,
+                       "no_cross_container_shell":  true
+                   },
+    "regression_sid":  9000010,
+    "status":  "CLOSED_VISUAL_SYNCED",
+    "timestamp_utc":  "2026-12-19T04:13:56Z"
+}

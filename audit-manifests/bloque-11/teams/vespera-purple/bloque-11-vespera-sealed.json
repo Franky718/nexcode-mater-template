@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-11",
+    "status":  "CLOSED_COMPLETE_VESPERA_SYNC",
+    "identity_sha256":  "287292b5ffe1bf1b8626276ae0d6249c460631acf4ebecdb2615b69d1b31877b",
+    "rule_sha256":  "cc6123d85941acc146b5b5b08e799ac12fdabe0ad8da01f75cd795a2bcf274fb",
+    "termux_status":  "VESPERA_TERMUX_CLOSED=True",
+    "secrets_included":  false
+}
