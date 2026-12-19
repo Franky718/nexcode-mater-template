@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-08",
+    "status":  "CLOSED_BASELINE_VERIFIED",
+    "win_baseline_sha":  "fab097565c6040eac51beacb509345ecde8262febae3142b9a8d6c99d3e4e515",
+    "termux_tar_status":  "VERIFIED_LOCAL_OK",
+    "git_main_commit":  "38246430083010f7031718edbe241e7aaa3a07c0",
+    "secrets_included":  false
+}
