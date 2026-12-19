@@ -1,0 +1,19 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "team":  "guardian-blue",
+    "container_profile":  "guardian-lab",
+    "network_isolation":  "guardian_net_isolated",
+    "capabilities":  [
+                         "suricata_sid_9000001+",
+                         "eve_telemetry",
+                         "vlan_acl_audit",
+                         "sha256_sealing"
+                     ],
+    "allowed_targets":  [
+                            "127.0.0.1:8765",
+                            "192.168.100.0/24-audit"
+                        ],
+    "write_scope":  "audit-manifests/bloque-10/guardian-blue",
+    "prev_b9_seal_sha":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "secrets_included":  false
+}

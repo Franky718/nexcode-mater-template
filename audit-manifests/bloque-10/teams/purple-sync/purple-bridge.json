@@ -1,0 +1,15 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "team":  "purple-team",
+    "mode":  "isolated_learning_correlation",
+    "prev_b9_seal_sha":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "guardian_blue_sha256":  "cf7cfea9b673bf555663dac21fced224515112a025b684d24081ec74eeaf20c7",
+    "lilith_red_sha256":  "5d9bfc52684b0cc9a37ef9c57569e4b666bddbe7a7dcc26fba15be5c96eb603c",
+    "cross_container_shell":  false,
+    "feedback_loop":  [
+                          "lilith_finding_sanitized",
+                          "guardian_rule_candidate",
+                          "purple_regression_check"
+                      ],
+    "secrets_included":  false
+}

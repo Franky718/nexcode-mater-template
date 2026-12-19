@@ -1,0 +1,19 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "team":  "lilith-red",
+    "container_profile":  "lilith-lab",
+    "network_isolation":  "lilith_lab_sandbox_only",
+    "capabilities":  [
+                         "controlled_simulation",
+                         "segmentation_probe",
+                         "dry_run_payloads"
+                     ],
+    "forbidden_targets":  [
+                              "production_wan",
+                              "vlan10_admin_direct",
+                              "secrets_vault"
+                          ],
+    "write_scope":  "audit-manifests/bloque-10/lilith-red",
+    "prev_b9_seal_sha":  "0365f5cd1a456335448a35f2fd9d2761ddf80d636ec45f016619bc5b586eff01",
+    "secrets_included":  false
+}
