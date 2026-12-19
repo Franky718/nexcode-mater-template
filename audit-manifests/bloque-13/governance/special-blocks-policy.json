@@ -1,0 +1,21 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-13",
+    "status":  "CLOSED_COMPLETE_FINAL",
+    "current_block":  13,
+    "max_regular_block":  20,
+    "on_cap_reached":  "ENABLE_SPECIAL_TRACKS",
+    "special_tracks_reserved":  [
+                                    "especial-ai-core",
+                                    "especial-gaming",
+                                    "especial-productos",
+                                    "especial-ciberseguridad"
+                                ],
+    "governance_nodes":  [
+                             "lilit",
+                             "guardian",
+                             "vespera"
+                         ],
+    "cleaners_locked":  true,
+    "secrets_included":  false
+}
