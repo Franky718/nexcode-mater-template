@@ -1,0 +1,43 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-07",
+    "status":  "VALIDATED_STAGE_1",
+    "prev_bloque06_tar":  "7f72ffadb452700112dc2acf5b034165cdd0967883c9684bf3ac395d65c0e1dd",
+    "target_host":  "generativelanguage.googleapis.com",
+    "tls_443_ok":  true,
+    "phone_8022_ok":  true,
+    "receiver_8765_ok":  false,
+    "vlans":  [
+                  {
+                      "cidr":  "10.40.10.0/24",
+                      "vlan":  10,
+                      "name":  "Admin",
+                      "status":  "DEFINED"
+                  },
+                  {
+                      "cidr":  "10.40.20.0/24",
+                      "vlan":  20,
+                      "name":  "Apps_APIs",
+                      "status":  "DEFINED"
+                  },
+                  {
+                      "cidr":  "10.40.30.0/24",
+                      "vlan":  30,
+                      "name":  "IoT_Plant",
+                      "status":  "DEFINED"
+                  },
+                  {
+                      "cidr":  "10.40.40.0/24",
+                      "vlan":  40,
+                      "name":  "Guests",
+                      "status":  "DEFINED"
+                  },
+                  {
+                      "cidr":  "10.40.50.0/24",
+                      "vlan":  50,
+                      "name":  "MAN_Transit",
+                      "status":  "DEFINED"
+                  }
+              ],
+    "secrets_included":  false
+}
