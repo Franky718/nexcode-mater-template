@@ -2,9 +2,9 @@
     "org":  "NEXCODE Interactive S.A.S.",
     "block_cycle":  "bloque-06",
     "status":  "CLOSED_COMPLETE_CROSS_VERIFIED",
-    "sync_status":  "PENDING_SCP_PATH",
+    "sync_status":  "VERIFIED_MANUAL_HASH",
     "win_stage1_sha256":  "86eefcf38ca756b2c6e35644a8ea7b7c155e530265993b2476d6bc8bc61d3241",
-    "termux_tar_sha256":  "PENDING_MANUAL_TERMUX_HASH",
+    "termux_tar_sha256":  "7f72ffadb452700112dc2acf5b034165cdd0967883c9684bf3ac395d65c0e1dd",
     "tailscale0_termux":  "absent",
     "git_main_commit":  "39db9da816ca44b63b9927cb8a7168fb9524a674",
     "secrets_included":  false
