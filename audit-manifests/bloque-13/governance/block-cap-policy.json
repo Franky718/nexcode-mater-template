@@ -1,0 +1,15 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-13",
+    "status":  "CLOSED_FINAL_CAPPED",
+    "current_block":  13,
+    "max_block_cap":  20,
+    "retain_blocks":  8,
+    "governance_nodes":  [
+                             "lilit",
+                             "guardian",
+                             "vespera"
+                         ],
+    "cleaners_locked":  true,
+    "secrets_included":  false
+}
