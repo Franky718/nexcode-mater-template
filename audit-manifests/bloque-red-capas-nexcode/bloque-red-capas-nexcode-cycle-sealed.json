@@ -1,0 +1,10 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-red-capas-nexcode",
+    "status":  "CLOSED_COMPLETE_CROSS_VERIFIED",
+    "phone_ip_sync":  "192.168.100.102",
+    "win_close_json_sha256":  "18e320ad04c48ce817d7061a813cf3965d5abe190545f279d77c75bc2be2ff6a",
+    "termux_close_tar_sha256":  "a35008f0ff2b4e8821ac990b4810ecaab3d7b4a58be598dd06621d79bec6e27a",
+    "git_main_commit":  "b628e07b5d5ce93ff44240d6beb46e83d159e34c",
+    "secrets_included":  false
+}
