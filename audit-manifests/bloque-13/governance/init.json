@@ -1,0 +1,14 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-13",
+    "status":  "OPENED",
+    "target_device":  "Redmi 10 (192.168.100.86:42839)",
+    "protected_nodes":  [
+                            "laptop",
+                            "termux_host",
+                            "lilit",
+                            "guardian",
+                            "vespera"
+                        ],
+    "secrets_included":  false
+}
