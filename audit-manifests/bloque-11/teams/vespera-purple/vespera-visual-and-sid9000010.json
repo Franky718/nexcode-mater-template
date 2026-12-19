@@ -1,0 +1,27 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-11",
+    "team_name":  "Vespera",
+    "role":  "purple-team",
+    "container":  "vespera-purple-lab",
+    "visual_theme":  {
+                         "palette":  [
+                                         "purple_neon",
+                                         "crimson_red_team",
+                                         "cyan_blue_team",
+                                         "metallic_chrome"
+                                     ],
+                         "banner_title":  "VESPERA - PURPLE TEAM EDITION",
+                         "avatar_status":  "PENDING_CHARACTER_COMPOSITE"
+                     },
+    "regression_test":  {
+                            "test_id":  "PT-VLAN40-TO-VLAN10-001",
+                            "src_vlan":  40,
+                            "src_cidr":  "10.40.40.0/24",
+                            "dst_vlan":  10,
+                            "dst_cidr":  "10.40.10.0/24",
+                            "expected_action":  "DROP_AND_ALERT",
+                            "suricata_sid":  9000010
+                        },
+    "secrets_included":  false
+}

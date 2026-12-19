@@ -1,0 +1,1 @@
+alert ip 10.40.40.0/24 any -> 10.40.10.0/24 any (msg:"NEXCODE-VESPERA VLAN40 Guests to VLAN10 Admin blocked attempt"; sid:9000010; rev:1; classtype:attempted-admin;)
