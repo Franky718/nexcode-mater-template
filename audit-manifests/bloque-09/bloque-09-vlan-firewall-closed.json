@@ -1,0 +1,65 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-09",
+    "status":  "CLOSED_NO_LOOP_VERIFIED",
+    "prev_b8_seal_sha":  "6a6b74f7af2161b10b9c07da1fd110d4b70f71d18237e87e6ff9bb10c7a6338",
+    "firewall_rule":  "NEXCODE-8765-LAN (192.168.100.0/24)",
+    "listeners_8765_count":  1,
+    "loop_risk_detected":  false,
+    "active_ipv4_ifaces":  [
+                               {
+                                   "InterfaceAlias":  "vEthernet (WSL (Hyper-V firewall))",
+                                   "IPAddress":  "172.24.176.1"
+                               },
+                               {
+                                   "InterfaceAlias":  "VMware Network Adapter VMnet8",
+                                   "IPAddress":  "192.168.177.1"
+                               },
+                               {
+                                   "InterfaceAlias":  "VMware Network Adapter VMnet1",
+                                   "IPAddress":  "192.168.125.1"
+                               },
+                               {
+                                   "InterfaceAlias":  "Wi-Fi",
+                                   "IPAddress":  "192.168.100.62"
+                               }
+                           ],
+    "vlan_matrix":  [
+                        {
+                            "vlan":  10,
+                            "name":  "Admin",
+                            "cidr":  "10.40.10.0/24",
+                            "loop_guard":  "STP_BPDU_GUARD",
+                            "policy":  "ALLOW_MGMT_ONLY"
+                        },
+                        {
+                            "vlan":  20,
+                            "name":  "Apps_APIs",
+                            "cidr":  "10.40.20.0/24",
+                            "loop_guard":  "ROOT_GUARD",
+                            "policy":  "ALLOW_8765_LAN"
+                        },
+                        {
+                            "vlan":  30,
+                            "name":  "IoT_Plant",
+                            "cidr":  "10.40.30.0/24",
+                            "loop_guard":  "STORM_CONTROL",
+                            "policy":  "ISOLATE_EAST_WEST"
+                        },
+                        {
+                            "vlan":  40,
+                            "name":  "Guests",
+                            "cidr":  "10.40.40.0/24",
+                            "loop_guard":  "CLIENT_ISOLATE",
+                            "policy":  "DENY_TO_VLAN10_20"
+                        },
+                        {
+                            "vlan":  50,
+                            "name":  "MAN_Transit",
+                            "cidr":  "10.40.50.0/24",
+                            "loop_guard":  "LOOP_DETECT",
+                            "policy":  "CONTROLLED_TRANSIT"
+                        }
+                    ],
+    "secrets_included":  false
+}
