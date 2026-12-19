@@ -1,0 +1,11 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-08",
+    "status":  "BASELINE_ACTIVE",
+    "prev_b7_seal_sha":  "6dd5d205bb291dcf290cb6fc0311e6fae9f5613c339be5472286e4c0db7928",
+    "target_host":  "generativelanguage.googleapis.com",
+    "tls_443_ok":  true,
+    "phone_8022_ok":  true,
+    "listener_8765_ok":  true,
+    "secrets_included":  false
+}
