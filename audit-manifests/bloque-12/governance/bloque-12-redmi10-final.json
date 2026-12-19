@@ -1,0 +1,8 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block_cycle":  "bloque-12",
+    "status":  "CLOSED_FINAL_ADB_AND_SSH_READY",
+    "target_device":  "Redmi 10 (192.168.100.86:42839)",
+    "platform_tools":  "C:\\platform-tools",
+    "secrets_included":  false
+}
