@@ -1,6 +1,6 @@
 {
     "org":  "NEXCODE Interactive S.A.S.",
-    "updated_utc":  "2026-12-20T05:41:23Z",
+    "updated_utc":  "2026-12-20T05:59:36Z",
     "blocks_limit":  25,
     "special_blocks":  "ENABLED",
     "blocks":  {
@@ -213,6 +213,16 @@
                                      "last_manifest_sha256":  "e3e84972c34b2806352367451fe650f212a7f8c83e2cbe430fc89f835b505cd6",
                                      "last_receipt":  "close-20261220T054123Z.json",
                                      "last_closed_utc":  "2026-12-20T05:41:23Z"
+                                 },
+                   "bloque-22":  {
+                                     "number":  22,
+                                     "tier":  "SPECIAL",
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
+                                     "files_verified":  1,
+                                     "last_manifest_sha256":  "aed02c99decafcaaac762141696846835066ce2e02092ba62e1449eff9e02471",
+                                     "last_receipt":  "close-20261220T055936Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:59:36Z"
                                  }
                }
 }
