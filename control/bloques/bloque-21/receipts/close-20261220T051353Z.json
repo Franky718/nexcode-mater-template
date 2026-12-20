@@ -1,0 +1,10 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block":  "bloque-21",
+    "tier":  "SPECIAL",
+    "status":  "READY_TO_LOAD",
+    "scope":  "Entorno autonomo y terminales en segundo plano",
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "created_utc":  "2026-12-20T05:13:53Z"
+}

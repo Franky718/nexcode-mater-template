@@ -97,7 +97,7 @@ function Invoke-CloseBlock {
   $rcptHash = (Get-FileHash -Path $rcptPath -Algorithm SHA256).Hash.ToLowerInvariant()
   Write-Lf "$rcptPath.sha256" "$rcptHash  $rcptName"
   Copy-Item -Path $rcptPath -Destination (Join-Path $arch $rcptName) -Force
-  $entry.tier="STANDARD"; $entry.status="CYCLE_CLOSED"; $entry.marker=$finalMarker
+  $entry.tier = if ($entry.tier) { $entry.tier } else { "STANDARD" }; $entry.status="CYCLE_CLOSED"; $entry.marker=$finalMarker
   $entry.files_verified=$vFiles.Count; $entry.last_manifest_sha256=$manifestSha
   $entry.last_receipt=$rcptName; $entry.last_closed_utc=$tsIso; $board.updated_utc=$tsIso
   Write-Lf $StatusPath ($board | ConvertTo-Json -Depth 8)
