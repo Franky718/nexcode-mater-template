@@ -1,0 +1,208 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "updated_utc":  "2026-12-20T04:22:02Z",
+    "blocks_limit":  20,
+    "special_blocks":  "15-20",
+    "blocks":  {
+                   "bloque-01":  {
+                                     "number":  1,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-02":  {
+                                     "number":  2,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-03":  {
+                                     "number":  3,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-04":  {
+                                     "number":  4,
+                                     "tier":  "STANDARD",
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "15/14",
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  "2026-12-20T01:59:16Z"
+                                 },
+                   "bloque-05":  {
+                                     "number":  5,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-06":  {
+                                     "number":  6,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-07":  {
+                                     "number":  7,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-08":  {
+                                     "number":  8,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-09":  {
+                                     "number":  9,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-10":  {
+                                     "number":  10,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-11":  {
+                                     "number":  11,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-12":  {
+                                     "number":  12,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-13":  {
+                                     "number":  13,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-14":  {
+                                     "number":  14,
+                                     "tier":  "STANDARD",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-15":  {
+                                     "number":  15,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-16":  {
+                                     "number":  16,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-17":  {
+                                     "number":  17,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-18":  {
+                                     "number":  18,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-19":  {
+                                     "number":  19,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 },
+                   "bloque-20":  {
+                                     "number":  20,
+                                     "tier":  "SPECIAL",
+                                     "status":  "READY_TO_LOAD",
+                                     "marker":  null,
+                                     "files_verified":  0,
+                                     "last_manifest_sha256":  null,
+                                     "last_receipt":  null,
+                                     "last_closed_utc":  null
+                                 }
+               }
+}

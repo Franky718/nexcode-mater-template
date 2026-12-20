@@ -1,4 +1,4 @@
-﻿create table if not exists public.plant_events (
+create table if not exists public.plant_events (
   id bigserial primary key,
   tenant_id uuid not null,
   block_id text not null check (block_id ~ '^bloque-(0[1-9]|1[0-9]|20)$'),

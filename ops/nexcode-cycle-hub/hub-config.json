@@ -1,0 +1,14 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "repo":  "Franky718/nexcode-mater-template",
+    "branch":  "main",
+    "blocks_limit":  20,
+    "standard_blocks":  "01-14",
+    "special_blocks":  "15-20",
+    "preserved_markers":  {
+                              "bloque-04":  "15/14"
+                          },
+    "line_endings":  "LF",
+    "encoding":  "UTF-8-NO-BOM",
+    "secrets_policy":  "ZERO_SECRETS"
+}

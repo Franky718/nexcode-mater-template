@@ -1,4 +1,4 @@
-﻿from fastapi import FastAPI, Header, HTTPException
+from fastapi import FastAPI, Header, HTTPException
 import sqlite3, os
 
 DB_PATH = os.getenv("GATEWAY_SQLITE_PATH", "/data/gateway_wal.db")

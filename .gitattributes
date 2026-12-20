@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.rsc text eol=lf
+*.rules text eol=lf
+*.local text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf

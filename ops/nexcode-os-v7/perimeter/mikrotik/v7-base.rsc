@@ -1,4 +1,4 @@
-﻿/interface bridge add name=br-nexcode vlan-filtering=yes
+/interface bridge add name=br-nexcode vlan-filtering=yes
 /interface vlan add interface=br-nexcode name=vlan10-mgmt vlan-id=10
 /interface vlan add interface=br-nexcode name=vlan20-lan  vlan-id=20
 /interface vlan add interface=br-nexcode name=vlan30-iot  vlan-id=30
