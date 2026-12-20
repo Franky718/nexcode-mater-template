@@ -1,0 +1,2 @@
+﻿alert tcp any any -> $HOME_NET 445 (msg:"NEXCODE OS v7 SMB Inbound Probe"; sid:7000445; rev:1;)
+alert http any any -> $HOME_NET any (msg:"NEXCODE OS v7 Suspicious User-Agent"; content:"sqlmap"; nocase; sid:7000080; rev:1;)

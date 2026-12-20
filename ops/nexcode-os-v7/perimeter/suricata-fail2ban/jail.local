@@ -1,0 +1,11 @@
+﻿[DEFAULT]
+bantime = 1h
+findtime = 10m
+maxretry = 5
+banaction = nftables-multiport
+
+[nexcode-guardian-relay]
+enabled = true
+port = http,https,8022
+filter = sshd
+logpath = /var/log/suricata/fast.log
