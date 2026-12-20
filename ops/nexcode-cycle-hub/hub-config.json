@@ -3,8 +3,8 @@
     "repo":  "Franky718/nexcode-mater-template",
     "branch":  "main",
     "blocks_limit":  20,
-    "standard_blocks":  "01-14",
-    "special_blocks":  "15-20",
+    "standard_blocks":  "01-20",
+    "special_blocks":  "NONE",
     "preserved_markers":  {
                               "bloque-04":  "15/14"
                           },

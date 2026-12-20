@@ -1,8 +1,8 @@
 {
     "org":  "NEXCODE Interactive S.A.S.",
-    "updated_utc":  "2026-12-20T04:22:02Z",
+    "updated_utc":  "2026-12-20T04:42:57Z",
     "blocks_limit":  20,
-    "special_blocks":  "15-20",
+    "special_blocks":  "NONE",
     "blocks":  {
                    "bloque-01":  {
                                      "number":  1,
@@ -146,7 +146,7 @@
                                  },
                    "bloque-15":  {
                                      "number":  15,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
@@ -156,7 +156,7 @@
                                  },
                    "bloque-16":  {
                                      "number":  16,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
@@ -166,7 +166,7 @@
                                  },
                    "bloque-17":  {
                                      "number":  17,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
@@ -176,7 +176,7 @@
                                  },
                    "bloque-18":  {
                                      "number":  18,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
@@ -186,7 +186,7 @@
                                  },
                    "bloque-19":  {
                                      "number":  19,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
@@ -196,7 +196,7 @@
                                  },
                    "bloque-20":  {
                                      "number":  20,
-                                     "tier":  "SPECIAL",
+                                     "tier":  "STANDARD",
                                      "status":  "READY_TO_LOAD",
                                      "marker":  null,
                                      "files_verified":  0,
