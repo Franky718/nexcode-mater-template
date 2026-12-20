@@ -1,0 +1,10 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block":  "bloque-21",
+    "tier":  "SPECIAL",
+    "status":  "CYCLE_CLOSED",
+    "scope":  "Cierre completo BG PowerShell/WSL2/Termux",
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "closed_utc":  "2026-12-20T05:41:23Z"
+}
