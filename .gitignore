@@ -27,3 +27,5 @@ secrets/
 private/
 control/bloques/*/inbox/*
 !control/bloques/*/inbox/.gitkeep
+
+.next/
