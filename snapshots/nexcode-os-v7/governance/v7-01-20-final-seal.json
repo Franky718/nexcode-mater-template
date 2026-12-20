@@ -1,0 +1,12 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "status":  "CYCLE_CLOSED",
+    "blocks_limit":  20,
+    "special_blocks":  "15-20",
+    "bloque_04_marker":  "15/14",
+    "windows_bundle":  "nexcode-os-registry-v7-01-20-win-20261220T011236Z.tar.gz",
+    "windows_sha256":  "ef45996966aed462bcd6154662b7bc4fb351bbc3137db1ea557fce7d89d10319",
+    "non_dir_bad":  41,
+    "secrets_included":  false,
+    "sealed_at_utc":  "2026-12-20T01:59:16Z"
+}
