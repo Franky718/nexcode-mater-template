@@ -1,38 +1,38 @@
 {
     "org":  "NEXCODE Interactive S.A.S.",
-    "updated_utc":  "2026-12-20T04:42:57Z",
+    "updated_utc":  "2026-12-20T05:06:17Z",
     "blocks_limit":  20,
     "special_blocks":  "NONE",
     "blocks":  {
                    "bloque-01":  {
                                      "number":  1,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-02":  {
                                      "number":  2,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-03":  {
                                      "number":  3,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-04":  {
                                      "number":  4,
@@ -47,162 +47,162 @@
                    "bloque-05":  {
                                      "number":  5,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "1/1",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
                                      "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-06":  {
                                      "number":  6,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-07":  {
                                      "number":  7,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-08":  {
                                      "number":  8,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-09":  {
                                      "number":  9,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-10":  {
                                      "number":  10,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-11":  {
                                      "number":  11,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-12":  {
                                      "number":  12,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-13":  {
                                      "number":  13,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-14":  {
                                      "number":  14,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-15":  {
                                      "number":  15,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-16":  {
                                      "number":  16,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-17":  {
                                      "number":  17,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-18":  {
                                      "number":  18,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-19":  {
                                      "number":  19,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  },
                    "bloque-20":  {
                                      "number":  20,
                                      "tier":  "STANDARD",
-                                     "status":  "READY_TO_LOAD",
-                                     "marker":  null,
+                                     "status":  "CYCLE_CLOSED",
+                                     "marker":  "CLOSED",
                                      "files_verified":  0,
                                      "last_manifest_sha256":  null,
-                                     "last_receipt":  null,
-                                     "last_closed_utc":  null
+                                     "last_receipt":  "close-20261220T050617Z.json",
+                                     "last_closed_utc":  "2026-12-20T05:06:17Z"
                                  }
                }
 }

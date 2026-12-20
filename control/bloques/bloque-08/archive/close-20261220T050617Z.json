@@ -1,0 +1,10 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block":  "bloque-08",
+    "tier":  "STANDARD",
+    "status":  "CYCLE_CLOSED",
+    "scope":  "IA hibrida Ollama + LiteLLM",
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "closed_utc":  "2026-12-20T05:06:17Z"
+}

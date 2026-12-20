@@ -1,0 +1,10 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block":  "bloque-03",
+    "tier":  "STANDARD",
+    "status":  "CYCLE_CLOSED",
+    "scope":  null,
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "closed_utc":  "2026-12-20T05:06:17Z"
+}

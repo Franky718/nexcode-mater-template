@@ -1,0 +1,10 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "block":  "bloque-10",
+    "tier":  "STANDARD",
+    "status":  "CYCLE_CLOSED",
+    "scope":  "OCR Supabase + timers systemd",
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "closed_utc":  "2026-12-20T05:06:17Z"
+}
