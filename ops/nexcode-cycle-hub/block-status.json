@@ -236,14 +236,16 @@
                                  }
                },
     "bg_sync":  {
-                    "updated_utc":  "2026-12-20T06:35:10Z",
-                    "windows_head":  "6301539",
+                    "updated_utc":  "2026-12-20T06:44:57Z",
+                    "windows_head":  "97d04d8",
                     "sandbox_state":  "WSL_PODMAN_OK(Ubuntu)",
-                    "termux_link":  "TERMUX_8022_WAKELOCK_HEAD_6301539",
+                    "termux_link":  "TERMUX_8022_WAKELOCK_ACTIVE",
                     "bg_tasks":  [
-                                     "NEXCODE-PortProxy-BG",
                                      "NEXCODE-Autonomo-BG",
-                                     "NEXCODE-SSH-2222"
+                                     "Nexcode-Limpiador-Automatico",
+                                     "NEXCODE-OS-v7-Sync",
+                                     "NEXCODE-PortProxy-BG",
+                                     "NEXCODE-Sandbox-BG"
                                  ]
                 }
 }
