@@ -1,0 +1,9 @@
+﻿{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "scope":  "nexcode-os-registry + blocks 01..20 v7",
+    "windows_bundle":  "nexcode-os-registry-v7-01-20-win-20261220T011236Z.tar.gz",
+    "windows_sha256":  "ef45996966aed462bcd6154662b7bc4fb351bbc3137db1ea557fce7d89d10319",
+    "bad_entries":  41,
+    "secrets_found":  0,
+    "closed_at_utc":  "2026-12-20T01:57:11Z"
+}
