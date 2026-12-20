@@ -234,5 +234,16 @@
                                      "last_receipt":  "close-20261220T062024Z.json",
                                      "last_closed_utc":  "2026-12-20T06:20:24Z"
                                  }
-               }
+               },
+    "bg_sync":  {
+                    "updated_utc":  "2026-12-20T06:28:03Z",
+                    "windows_head":  "3edb2fd",
+                    "sandbox_state":  "WSL_PODMAN_MISSING",
+                    "termux_link":  "OFFLINE_OR_SSHD_STOPPED",
+                    "bg_tasks":  [
+                                     "NEXCODE-PortProxy-BG",
+                                     "NEXCODE-Autonomo-BG",
+                                     "NEXCODE-SSH-2222"
+                                 ]
+                }
 }
