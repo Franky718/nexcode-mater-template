@@ -1,0 +1,11 @@
+{
+    "org":  "NEXCODE Interactive S.A.S.",
+    "repo":  "Franky718/nexcode-mater-template",
+    "block":  "bloque-22",
+    "tier":  "SPECIAL",
+    "status":  "CYCLE_CLOSED",
+    "scope":  "Bloque especial 22 inicializado y cerrado tras bloque-21",
+    "node":  "WINDOWS",
+    "secrets_included":  false,
+    "closed_utc":  "2026-12-20T06:02:50Z"
+}
